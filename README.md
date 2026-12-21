@@ -6,7 +6,7 @@ An AI-assisted browser extension that helps assess claims in news articles, soci
 1. Download and unzip this folder
 2. Go to `chrome://extensions` (or `edge://` / `brave://`)
 3. Enable **Developer mode** → click **"Load unpacked"** → select this folder
-4. Pin the VerifyFacts icon in your toolbar
+4. Pin the VerifyFacts icon in your toolbar.
 
 ## Usage
 
