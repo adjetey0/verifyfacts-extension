@@ -14,7 +14,7 @@ An AI-assisted browser extension that helps assess claims in news articles, soci
 - Click the icon → **"Selection"** to verify highlighted text
 - Right-click selected text, a page, image, or link → **"Verify with VerifyFacts"**
 - After a result → **Claims tab** → **"Highlight on page"** to flag claims inline
-- Click the 🌙/☀️ icon to switch between dark and light mode
+- Click the 🌙/☀️ icon to switch between dark and light mode.
 
 ## How it works
 
