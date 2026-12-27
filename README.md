@@ -23,7 +23,7 @@ User clicks → Extension extracts page content
            → Sends to VerifyFacts backend server
            → Backend retrieves URL-only article text when possible
            → AI searches the web and assesses the provided claims
-           → Returns an AI assessment, search citations, and limitations
+           → Returns an AI assessment, search citations, and limitations.
 ```
 
 - **No API key needed by extension users** — the hosted backend handles requests
