@@ -6,7 +6,7 @@ An AI-assisted browser extension that helps assess claims in news articles, soci
 1. Download and unzip this folder
 2. Go to `chrome://extensions` (or `edge://` / `brave://`)
 3. Enable **Developer mode** → click **"Load unpacked"** → select this folder
-4. Pin the VerifyFacts icon in your toolbar.
+4. Pin the VerifyFacts icon in your toolbar
 
 ## Usage
 
@@ -14,7 +14,7 @@ An AI-assisted browser extension that helps assess claims in news articles, soci
 - Click the icon → **"Selection"** to verify highlighted text
 - Right-click selected text, a page, image, or link → **"Verify with VerifyFacts"**
 - After a result → **Claims tab** → **"Highlight on page"** to flag claims inline
-- Click the 🌙/☀️ icon to switch between dark and light mode.
+- Click the 🌙/☀️ icon to switch between dark and light mode
 
 ## How it works
 
